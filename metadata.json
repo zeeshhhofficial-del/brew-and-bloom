@@ -1,0 +1,7 @@
+{
+  "name": "Brew & Bloom Pune",
+  "description": "A premium, modern 3D-animated café website showcasing the vibrant coffee culture of Pune with glassmorphism, parallax effects, and interactive menus.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
